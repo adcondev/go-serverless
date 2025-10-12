@@ -1,2 +1,2 @@
 # go-serverless
-AWS Lambda with Go
+Digital Ocean Functions with Go
